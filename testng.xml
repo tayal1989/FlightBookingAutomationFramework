@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FlightBookingSuite" parallel="classes" thread-count="4">
+    <test name="FlightBookingTests">
+        <classes>
+            <class name="com.ixigo.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,41 @@
+2026-04-08 17:29:59 [TestNG-PoolService-2] INFO  com.ixigo.factory.DriverFactory - Initializing browser: chrome
+2026-04-08 17:29:59 [TestNG-PoolService-1] INFO  com.ixigo.factory.DriverFactory - Initializing browser: chrome
+2026-04-08 17:29:59 [TestNG-PoolService-3] INFO  com.ixigo.factory.DriverFactory - Initializing browser: chrome
+2026-04-08 17:30:09 [TestNG-PoolService-1] INFO  com.ixigo.factory.DriverFactory - Browser initialized successfully.
+2026-04-08 17:30:09 [TestNG-PoolService-1] INFO  com.ixigo.hooks.ApplicationHooks - Browser initialized logic complete in Hooks.
+2026-04-08 17:30:09 [TestNG-PoolService-1] INFO  com.ixigo.steps.FlightBookingSteps - Navigating to URL: https://www.ixigo.com/
+2026-04-08 17:30:11 [TestNG-PoolService-2] INFO  com.ixigo.factory.DriverFactory - Browser initialized successfully.
+2026-04-08 17:30:11 [TestNG-PoolService-2] INFO  com.ixigo.hooks.ApplicationHooks - Browser initialized logic complete in Hooks.
+2026-04-08 17:30:11 [TestNG-PoolService-2] INFO  com.ixigo.steps.FlightBookingSteps - Navigating to URL: https://www.ixigo.com/
+2026-04-08 17:30:11 [TestNG-PoolService-3] INFO  com.ixigo.factory.DriverFactory - Browser initialized successfully.
+2026-04-08 17:30:11 [TestNG-PoolService-3] INFO  com.ixigo.hooks.ApplicationHooks - Browser initialized logic complete in Hooks.
+2026-04-08 17:30:11 [TestNG-PoolService-3] INFO  com.ixigo.steps.FlightBookingSteps - Navigating to URL: https://www.ixigo.com/
+2026-04-08 17:30:11 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Handling possible popup before validation
+2026-04-08 17:30:14 [TestNG-PoolService-3] INFO  com.ixigo.pages.HomePage - Handling possible popup before validation
+2026-04-08 17:30:14 [TestNG-PoolService-2] INFO  com.ixigo.pages.HomePage - Handling possible popup before validation
+2026-04-08 17:30:15 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Validating home page elements using presence to avoid flakiness on graphics
+2026-04-08 17:30:15 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Entering source city
+2026-04-08 17:30:15 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Entering destination city
+2026-04-08 17:30:15 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Selecting a future departure date
+2026-04-08 17:30:16 [TestNG-PoolService-1] INFO  com.ixigo.pages.HomePage - Clicking on search button
+2026-04-08 17:30:17 [TestNG-PoolService-1] INFO  com.ixigo.pages.SearchResultsPage - Handling possible popup before checking search results
+2026-04-08 17:30:18 [TestNG-PoolService-2] INFO  com.ixigo.pages.HomePage - Validating home page elements using presence to avoid flakiness on graphics
+2026-04-08 17:30:18 [TestNG-PoolService-3] INFO  com.ixigo.pages.HomePage - Validating home page elements using presence to avoid flakiness on graphics
+2026-04-08 17:30:18 [TestNG-PoolService-2] INFO  com.ixigo.pages.HomePage - Entering source city
+2026-04-08 17:30:18 [TestNG-PoolService-3] INFO  com.ixigo.pages.HomePage - Entering source city
+2026-04-08 17:30:18 [TestNG-PoolService-2] INFO  com.ixigo.steps.FlightBookingSteps - Validating no matching city option error is displayed
+2026-04-08 17:30:18 [TestNG-PoolService-3] INFO  com.ixigo.pages.HomePage - Entering SAME destination city: New Delhi
+2026-04-08 17:30:18 [TestNG-PoolService-3] INFO  com.ixigo.steps.FlightBookingSteps - Verifying error for same source and destination
+2026-04-08 17:30:22 [TestNG-PoolService-1] INFO  com.ixigo.pages.SearchResultsPage - Checking if search results are loaded properly and validations match
+2026-04-08 17:30:22 [TestNG-PoolService-1] INFO  com.ixigo.pages.SearchResultsPage - Selecting the first flight from search results by clicking Book
+2026-04-08 17:30:22 [TestNG-PoolService-1] INFO  com.ixigo.steps.FlightBookingSteps - Proceeding with the booking
+2026-04-08 17:30:22 [TestNG-PoolService-1] INFO  com.ixigo.pages.BookingPage - Handling possible popup before traveller details
+2026-04-08 17:30:23 [TestNG-PoolService-2] INFO  com.ixigo.hooks.ApplicationHooks - Browser quit after scenario execution.
+2026-04-08 17:30:23 [TestNG-PoolService-3] INFO  com.ixigo.hooks.ApplicationHooks - Browser quit after scenario execution.
+2026-04-08 17:30:27 [TestNG-PoolService-1] INFO  com.ixigo.pages.BookingPage - Switched to active window/tab
+2026-04-08 17:30:28 [TestNG-PoolService-1] INFO  com.ixigo.pages.BookingPage - No free cancellation option displayed or clickable
+2026-04-08 17:30:28 [TestNG-PoolService-1] INFO  com.ixigo.pages.BookingPage - Clicked Continue button on Review Page
+2026-04-08 17:30:28 [TestNG-PoolService-1] INFO  com.ixigo.pages.BookingPage - Waiting for Log in to ixigo prompt
+2026-04-08 17:30:29 [TestNG-PoolService-1] INFO  com.ixigo.steps.FlightBookingSteps - Successfully verified login to ixigo with mobile number prompt.
+2026-04-08 17:30:29 [TestNG-PoolService-1] INFO  com.ixigo.steps.FlightBookingSteps - Screenshot saved successfully to: /Users/vishalagarwal/personal/code/FlightBookingAutomationFramework/target/login_prompt_verified.png
+2026-04-08 17:30:39 [TestNG-PoolService-1] INFO  com.ixigo.hooks.ApplicationHooks - Browser quit after scenario execution.

@@ -1,0 +1,66 @@
+Create an end-to-end automation framework using Java, Selenium, TestNG, and Cucumber to automate a flight booking flow from New Delhi to Bangalore, up to the payment page.
+Framework Requirements:
+1. Architecture:
+* Follow Page Object Model (POM)
+* Layered structure:
+    * Test Layer (Cucumber feature + step definitions)
+    * Page Layer (Page classes)
+    * Utility Layer (DriverFactory, Waits, Config, Logging)
+    * Hooks (setup/teardown)
+1. Tech Stack:
+* Java
+* Selenium WebDriver
+* TestNG
+* Cucumber (BDD)
+* Maven
+* log4j for logging
+* Allure for reporting
+1. Test Scenario (Core Flow): Automate the following steps:
+* Launch browser and open flight booking website (use any public demo site like MakeMyTrip, Cleartrip, or dummy site if needed)
+* Enter source city: New Delhi
+* Enter destination city: Bangalore
+* Select departure date
+* Click search flights
+* Wait for results page
+* Select a flight
+* Proceed to booking
+* Enter passenger details (use dummy data)
+* Proceed until payment page
+* Validate that user reached payment page
+1. Stability & Real-World Handling:
+* Handle dynamic elements (auto-suggestions, loaders)
+* Use explicit waits (avoid Thread.sleep)
+* Handle stale elements and retries
+* Use reusable methods for interactions
+1. Data Handling:
+* Store test data in config/properties or test data file
+* Avoid hardcoding values
+1. Reporting:
+* Integrate Allure reporting
+* Capture screenshots on failure
+1. Logging:
+* Use log4j for step-level logging
+1. Parallel Execution:
+* Support parallel execution using TestNG
+* Ensure thread-safe WebDriver using ThreadLocal
+1. Project Structure:
+* Provide clean folder structure
+* Explain purpose of each layer
+1. Sample Files:
+* Feature file for flight booking scenario
+* Step definition class
+* Page classes (HomePage, SearchResultsPage, BookingPage, PaymentPage)
+* DriverFactory implementation
+1. Validation:
+* Validate:
+    * correct search results loaded
+    * flight selected successfully
+    * navigation to payment page
+1. CI/CD Ready:
+* Provide Maven command to run tests
+Output:
+* Complete framework structure
+* Key class implementations
+* Sample working scenario
+* Execution steps
+

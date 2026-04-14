@@ -1,0 +1,4 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"","Flight Booking Flow","Book a flight from New Delhi to Ayodhya and reach the payment page","0","0","1","0","0"
+"","Flight Booking Flow","Search flight with invalid source city","0","0","1","0","0"
+"","Flight Booking Flow","Search flight without providing mandatory fields or same source and destination","0","0","1","0","0"
